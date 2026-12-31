@@ -1,0 +1,15 @@
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\bin\Debug\net8.0\dot_net_lab_1.exe
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\bin\Debug\net8.0\dot_net_lab_1.deps.json
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\bin\Debug\net8.0\dot_net_lab_1.runtimeconfig.json
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\bin\Debug\net8.0\dot_net_lab_1.dll
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\bin\Debug\net8.0\dot_net_lab_1.pdb
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.AssemblyInfoInputs.cache
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.AssemblyInfo.cs
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.csproj.CoreCompileInputs.cache
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.sourcelink.json
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.dll
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\refint\dot_net_lab_1.dll
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.pdb
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\dot_net_lab_1.genruntimeconfig.cache
+C:\csit\6_sem\net centric\lab codes\dot_net_lab_1\dot_net_lab_1\obj\Debug\net8.0\ref\dot_net_lab_1.dll

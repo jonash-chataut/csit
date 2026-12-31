@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\lab_8_IdentityDemo.props" />
+</Project>

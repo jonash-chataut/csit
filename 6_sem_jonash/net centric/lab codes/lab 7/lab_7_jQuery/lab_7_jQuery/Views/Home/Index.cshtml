@@ -1,0 +1,66 @@
+﻿
+<style>
+    #jonashForm {
+        width: 300px;
+        margin: auto;
+        padding: 20px;
+        background: #eef5ff;
+    }
+
+    #jonashForm input {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .error {
+        color: red;
+    }
+</style>
+
+<form id="jonashForm">
+    <h3>Jonash Student Form</h3>
+
+    <input name="name" placeholder="Name" />
+
+    <input name="email" placeholder="Email" />
+
+    <input name="password" type="password"
+           placeholder="Password" />
+
+    <button type="submit">Submit</button>
+</form>
+
+@section Scripts {
+
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+        @* for regular expressoin one *@
+    <script src="~/lib/jquery-validation/dist/additional-methods.min.js"></script> 
+   
+
+    <script>
+        // Jonash: jQuery validation rules
+        $("#jonashForm").validate({
+
+            rules: {
+                name: {
+                    required: true,
+                    minlength: 3
+                },
+
+                email: {
+                    required: true,
+                    // email: true
+                    pattern: /^[a-zA-Z0-9._%+-]+@@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
+                },
+
+                password: {
+                    required: true,
+                    minlength: 6
+                }
+            },
+
+            submitHandler: () => alert("Form submitted")
+
+        });
+    </script>
+}

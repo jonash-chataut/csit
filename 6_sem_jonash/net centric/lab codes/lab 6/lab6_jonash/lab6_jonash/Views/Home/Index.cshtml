@@ -1,0 +1,40 @@
+﻿
+<h2>Jonash State Management</h2>
+
+<p>@TempData["msg"]</p>
+
+<!-- 2. Hidden Field -->
+<form asp-action="Hidden" method="post">
+    <input type="hidden" name="id" value="101" />
+    <button type="submit">Send Hidden Id</button>
+</form>
+
+<br />
+
+<!-- 1. Query String -->
+<a href="/Home/Welcome?name=Jonash">Query String</a>
+
+<br />
+
+<!-- 3. Cookie -->
+<a href="/Home/SaveCookie?name=Jonash">Cookie</a>
+
+<br />
+
+<!-- 4. Session -->
+<a href="/Home/Login?name=Jonash">Session</a>
+
+<br />
+
+<!-- 5. TempData -->
+<a href="/Home/SaveStudent">TempData</a>
+
+<br />
+
+<!-- 6. HttpContext -->
+<a href="/Home/Browser">HttpContext</a>
+
+<br />
+
+<!-- 7. Cache -->
+<a href="/Home/Cache">Cache</a>

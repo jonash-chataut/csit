@@ -1,0 +1,15 @@
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\bin\Debug\net8.0\LAB 3 OOP.exe
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\bin\Debug\net8.0\LAB 3 OOP.deps.json
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\bin\Debug\net8.0\LAB 3 OOP.runtimeconfig.json
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\bin\Debug\net8.0\LAB 3 OOP.dll
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\bin\Debug\net8.0\LAB 3 OOP.pdb
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.AssemblyInfoInputs.cache
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.AssemblyInfo.cs
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.csproj.CoreCompileInputs.cache
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.sourcelink.json
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.dll
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\refint\LAB 3 OOP.dll
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.pdb
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\LAB 3 OOP.genruntimeconfig.cache
+C:\csit\6_sem\net centric\lab codes\LAB 3 OOP\LAB 3 OOP\obj\Debug\net8.0\ref\LAB 3 OOP.dll

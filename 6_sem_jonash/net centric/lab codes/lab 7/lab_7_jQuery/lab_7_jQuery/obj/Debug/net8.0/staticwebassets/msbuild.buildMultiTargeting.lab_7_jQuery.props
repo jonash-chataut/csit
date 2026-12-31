@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\lab_7_jQuery.props" />
+</Project>
